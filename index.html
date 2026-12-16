@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gande Maps — Studi Kasus Perancangan UI/UX | Nabil Sunu W.</title>
+  <meta name="description" content="Portofolio Studi Kasus Perancangan UI/UX Aplikasi Peta Kuliner UMKM Gande Maps dengan metode Design Thinking — Nabil Sunu W. (254311058), Prodi TRPL Politeknik Negeri Madiun." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Cartographic Contour Texture -->
+  <div class="topo-paper-bg" aria-hidden="true"></div>
+
+  <!-- Editorial Top Masthead -->
+  <header class="masthead" id="topNav">
+    <div class="masthead-inner">
+      <a href="#hero" class="brand-mark-wrap">
+        <span class="brand-stamp"><img src="assets/Group.png" alt=""></span>
+        <div class="brand-text">
+          <strong>GANDE MAPS</strong>
+          <span>Studi Kasus UI/UX • Nabil Sunu W.</span>
+        </div>
+      </a>
+
+      <nav class="nav-index" aria-label="Indeks Bab Design Thinking">
+        <a href="#profil" class="nav-item" data-section="profil"><span>01</span> Profil</a>
+        <a href="#empathize" class="nav-item" data-section="empathize"><span>02</span> Empathize</a>
+        <a href="#define" class="nav-item" data-section="define"><span>03</span> Define</a>
+        <a href="#ideate" class="nav-item" data-section="ideate"><span>04</span> Ideate</a>
+        <a href="#prototype" class="nav-item" data-section="prototype"><span>05</span> Prototype</a>
+        <a href="#test" class="nav-item" data-section="test"><span>06</span> Test</a>
+        <a href="#refleksi" class="nav-item" data-section="refleksi"><span>07</span> Refleksi</a>
+      </nav>
+
+      <div class="masthead-actions">
+        <span class="reading-meter" id="scrollHud" title="Progres Membaca">00%</span>
+        <a href="https://www.figma.com/design/D5GS6HMcO26UZ2KGDI54Wv/GANDEEE-Nabil?node-id=0-1&t=hppoz63JgoKEBzzP-1" target="_blank" rel="noopener noreferrer" class="btn-figma-header">
+          Figma Prototype ↗
+        </a>
+        <button class="menu-toggle" id="mobileMenuBtn" aria-label="Buka Daftar Bab">Menu</button>
+      </div>
+    </div>
+    <div class="hairline-progress"><div class="hairline-fill" id="scrollProgress"></div></div>
+  </header>
+
+  <!-- Mobile Chapter Sheet -->
+  <div class="mobile-sheet" id="mobileDrawer">
+    <a href="#profil" class="sheet-link">01. Profil Proyek &amp; Tim</a>
+    <a href="#empathize" class="sheet-link">02. Empathize (Observasi Lapangan)</a>
+    <a href="#define" class="sheet-link">03. Define &amp; Information Architecture</a>
+    <a href="#ideate" class="sheet-link">04. Ideate &amp; Crazy Brainstorming</a>
+    <a href="#prototype" class="sheet-link">05. Prototype (49 Layar &amp; UI Kit)</a>
+    <a href="#test" class="sheet-link">06. Test Lapangan &amp; Revisi</a>
+    <a href="#refleksi" class="sheet-link">07. Refleksi &amp; Hasil Akhir</a>
+  </div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero-section" id="hero">
+    <div class="container">
+      <!-- Archival Kicker Bar -->
+
+      <div class="hero-grid">
+        <div class="hero-editorial">
+
+          <h1 class="hero-title">
+            Gande Maps
+            <span class="hero-italic">Memetakan warung kuliner lokal dengan informasi yang jujur, utuh, dan siap dikunjungi.</span>
+          </h1>
+
+          <p class="hero-summary">
+            Perancangan produk digital dua peran untuk mengatasi kekecewaan pembeli akibat status buka/tutup warung yang keliru dan minimnya rincian harga menu, sekaligus memberi kendali mandiri bagi pelaku <strong>UMKM kuliner</strong> dalam mengelola profil usahanya.
+          </p>
+
+          <div class="hero-btn-group">
+            <a href="#prototype" class="btn-tactile-primary">
+              Telusuri 49 Layar Prototipe →
+            </a>
+            <a href="#test" class="btn-tactile-secondary">
+              Lihat Hasil Uji Ibu Putri
+            </a>
+            <a href="https://www.figma.com/design/D5GS6HMcO26UZ2KGDI54Wv/GANDEEE-Nabil?node-id=0-1&t=hppoz63JgoKEBzzP-1" target="_blank" rel="noopener noreferrer" class="btn-text-arrow">
+              Buka File Figma ↗
+            </a>
+          </div>
+
+          <!-- Architectural Spec Ledger -->
+          <div class="spec-ledger">
+            <div class="spec-cell">
+              <span class="spec-num">49</span>
+              <span class="spec-desc">Layar High-Fidelity</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-num">05</span>
+              <span class="spec-desc">Modul Lintas Peran</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-num">04</span>
+              <span class="spec-desc">Papan Figma Terhubung</span>
+            </div>
+            <div class="spec-cell spec-highlight">
+              <span class="spec-num">P1</span>
+              <span class="spec-desc">Uji Kantin UMKM Nyata</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Dual-Role Hardware Stage -->
+        <div class="hero-showcase">
+          <div class="showcase-toolbar">
+            <span class="toolbar-caption">Pratinjau Antarmuka:</span>
+            <div class="role-switch" role="tablist" aria-label="Pilih Peran Pengguna">
+              <button class="role-tab active" data-mode="buyer">Pembeli Kuliner</button>
+              <button class="role-tab" data-mode="seller">Mitra Penjual UMKM</button>
+            </div>
+          </div>
+
+          <div class="device-composition">
+            <div class="handset handset-rear">
+              <div class="handset-speaker"></div>
+              <img id="heroBackImg" src="assets/screens/2.1_Home_Peta_Kuliner_1.png" alt="Beranda Peta Kuliner Gande Maps" />
+            </div>
+
+            <div class="handset handset-front">
+              <div class="handset-speaker"></div>
+              <img id="heroFrontImg" src="assets/screens/Detail_Warung.png" alt="Detail Warung UMKM Gande Maps" />
+            </div>
+
+            <div class="spec-callout callout-top" id="heroBadgeTop">
+              <span class="status-dot-green"></span>
+              <div>
+                <small>STATUS OPERASIONAL</small>
+                <strong>BUKA • Terverifikasi</strong>
+              </div>
+            </div>
+
+            <div class="spec-callout callout-bottom" id="heroBadgeBottom">
+              <span class="rating-stamp">4.9 ★</span>
+              <div>
+                <small>TRANSPARANSI</small>
+                <strong>Menu, Harga &amp; QRIS</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BENANG MERAH METODOLOGI ==================== -->
+  <section class="methodology-strip">
+    <div class="container">
+      <div class="strip-head">
+        <span class="chapter-code">ALUR LOGIKA PERANCANGAN</span>
+        <h2>Keterkaitan Antarfase Design Thinking</h2>
+        <p>Setiap keputusan visual pada prototipe diturunkan langsung dari temuan lapangan, bukan sekadar asumsi estetika.</p>
+      </div>
+
+      <div class="flow-ledger">
+        <a href="#empathize" class="flow-step">
+          <div class="flow-step-top">
+            <span class="step-roman">01</span>
+            <span class="step-dir">→</span>
+          </div>
+          <h3>Empathize</h3>
+          <p>Keluhan warung tutup mendadak &amp; minimnya info harga dari observasi pembeli dan penjual UMKM.</p>
+          <span class="step-deliverable">Kartu Observasi Lapangan</span>
+        </a>
+
+        <a href="#define" class="flow-step">
+          <div class="flow-step-top">
+            <span class="step-roman">02</span>
+            <span class="step-dir">→</span>
+          </div>
+          <h3>Define</h3>
+          <p>Sintesis <em>Affinity Diagram</em> menetapkan <em>Main Problem</em>, 3 <em>How Might We</em>, dan <em>IA</em> 6 cabang.</p>
+          <span class="step-deliverable">Rumusan Masalah &amp; IA</span>
+        </a>
+
+        <a href="#ideate" class="flow-step">
+          <div class="flow-step-top">
+            <span class="step-roman">03</span>
+            <span class="step-dir">→</span>
+          </div>
+          <h3>Ideate</h3>
+          <p>Sketsa cepat <em>Crazy Brainstorming</em> &amp; pemeringkatan 14 ide pada kuadran <em>Quick Wins</em>.</p>
+          <span class="step-deliverable">Prioritas Fitur Inti</span>
+        </a>
+
+        <a href="#prototype" class="flow-step">
+          <div class="flow-step-top">
+            <span class="step-roman">04</span>
+            <span class="step-dir">→</span>
+          </div>
+          <h3>Prototype</h3>
+          <p>Penurunan <em>Wireflow</em> &amp; <em>UI Kit</em> menjadi 49 layar interaktif lintas peran pembeli &amp; mitra.</p>
+          <span class="step-deliverable">49 Layar High-Fidelity</span>
+        </a>
+
+        <a href="#test" class="flow-step">
+          <div class="flow-step-top">
+            <span class="step-roman">05</span>
+            <span class="step-dir">✓</span>
+          </div>
+          <h3>Test &amp; Iterasi</h3>
+          <p>Uji lapangan langsung bersama Ibu Putri menghasilkan usulan <em>Active Filter Badge</em> &amp; <em>Reset</em>.</p>
+          <span class="step-deliverable">Evaluasi &amp; Revisi Terukur</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- ==================== 01. PROFIL PROYEK ==================== -->
+    <section class="chapter-section" id="profil">
+      <div class="container">
+        <div class="chapter-header">
+          <div class="chapter-meta">
+            <span class="chapter-num">BAB 01</span>
+            <span class="chapter-line"></span>
+            <span class="chapter-tag">IDENTITAS AKADEMIK &amp; EKOSISTEM TIM</span>
+          </div>
+          <h2>Profil Proyek</h2>
+          <p class="chapter-lead">Konteks pengembangan produk, segmentasi dua pengguna sasaran, pembagian peran anggota kelompok, serta akses terbuka ke seluruh papan kerja Figma.</p>
+        </div>
+
+        <!-- Student & Course Metadata Table -->
+        <div class="metadata-grid">
+          <div class="meta-box">
+            <span class="meta-key">Mahasiswa Penyusun</span>
+            <strong class="meta-val">Nabil Sunu W.</strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-key">Nomor Induk Mahasiswa</span>
+            <strong class="meta-val mono-num">254311058</strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-key">Program Studi &amp; Instansi</span>
+            <strong class="meta-val">Teknologi Rekayasa Perangkat Lunak, Politeknik Negeri Madiun</strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-key">Mata Kuliah &amp; Dosen Pengampu</span>
+            <strong class="meta-val">Perancangan UI/UX • Rahmania Kumalasari, S.Kom., M.Kom.</strong>
+          </div>
+        </div>
+
+        <!-- 4 Figma Boards Index -->
+        <div class="ink-archive-panel">
+          <div class="archive-head">
+            <div>
+              <span class="archive-kicker">ARSIP WORKSPACE FIGMA TERINTEGRASI</span>
+              <h3>Tautan Langsung 4 Papan Praktikum Kelompok 5</h3>
+            </div>
+            <span class="archive-hint">Klik kartu untuk membuka kanvas asli di tab baru</span>
+          </div>
+
+          <div class="archive-grid">
+            <a href="https://www.figma.com/design/WM1cCWj03K5aDt9BFs3aao/Empathize-Kelompok-5---Gande-Maps?node-id=164-3&p=f&t=TBmPGARThSZISTzy-0" target="_blank" rel="noopener noreferrer" class="archive-card">
+              <span class="ac-num">BOARD 01</span>
+              <strong>Empathize &amp; Riset Pengguna</strong>
+              <p>Kartu observasi Customer &amp; Penjual UMKM</p>
+              <span class="ac-link">Buka Papan Figma ↗</span>
+            </a>
+
+            <a href="https://www.figma.com/design/WM1cCWj03K5aDt9BFs3aao/Empathize-Kelompok-5---Gande-Maps?node-id=823-1424&p=f&t=TBmPGARThSZISTzy-0" target="_blank" rel="noopener noreferrer" class="archive-card">
+              <span class="ac-num">BOARD 02</span>
+              <strong>Crazy Brainstorming</strong>
+              <p>Eksplorasi sketsa ide cepat anggota kelompok</p>
+              <span class="ac-link">Buka Papan Figma ↗</span>
+            </a>
+
+            <a href="https://www.figma.com/design/WM1cCWj03K5aDt9BFs3aao/Empathize-Kelompok-5---Gande-Maps?node-id=445-185&p=f&t=TBmPGARThSZISTzy-0" target="_blank" rel="noopener noreferrer" class="archive-card">
+              <span class="ac-num">BOARD 03</span>
+              <strong>Low-Fidelity Design</strong>
+              <p>Wireflow &amp; Information Architecture</p>
+              <span class="ac-link">Buka Papan Figma ↗</span>
+            </a>
+
+            <a href="https://www.figma.com/design/D5GS6HMcO26UZ2KGDI54Wv/GANDEEE-Nabil?node-id=0-1&t=hppoz63JgoKEBzzP-1" target="_blank" rel="noopener noreferrer" class="archive-card ac-featured">
+              <span class="ac-num">BOARD 04 • UTAMA</span>
+              <strong>High-Fidelity &amp; Prototype</strong>
+              <p>UI Kit &amp; 49 Layar Interaktif Lengkap</p>
+              <span class="ac-link">Buka Prototipe Akhir ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="two-col-editorial mt-32">
+          <article class="paper-card">
+            <span class="eyebrow-pandan">Latar Belakang &amp; Tujuan Produk</span>
+            <h3>Mengapa Gande Maps Dirancang?</h3>
+            <p>
+              <strong>Gande Maps</strong> adalah aplikasi pemetaan kuliner berbasis lokasi yang dirancang khusus untuk ekosistem <strong>UMKM kuliner lokal</strong> (warung makan, kedai kopi, kantin, dan jajanan kaki lima di Kota Madiun dan sekitarnya).
+            </p>
+            <p>
+              <strong>Masalah Awal:</strong> Pencari kuliner kerap kecewa karena status buka/tutup pada aplikasi peta umum sering tidak akurat serta minimnya rincian harga menu sebelum berkunjung. Di sisi lain, pelaku UMKM kuliner berskala kecil kesulitan memperbarui jam operasional harian dan menampilkan katalog menu secara terstruktur.
+            </p>
+            <p>
+              <strong>Tujuan Perancangan:</strong> Menghadirkan antarmuka dua peran yang mempermudah pembeli memverifikasi informasi pra-kunjungan dalam satu layar sekaligus memberi kendali mandiri bagi mitra penjual UMKM untuk mengatur status buka/tutup, katalog menu, dan ulasan.
+            </p>
+          </article>
+
+          <article class="paper-card">
+            <span class="eyebrow-terakota">Pengguna Sasaran &amp; Tim Kelompok 5</span>
+            <h3>Segmentasi Peran &amp; Kontribusi Anggota</h3>
+            <div class="persona-stack">
+              <div class="persona-item p-pandan">
+                <strong>Peran A — Penjelajah Kuliner (Customer)</strong>
+                <p>Mahasiswa dan masyarakat lokal yang membutuhkan rekomendasi kuliner ramah kantong, akurat jam bukanya, terverifikasi ulasannya, dan dilengkapi navigasi rute langsung.</p>
+              </div>
+              <div class="persona-item p-kunyit">
+                <strong>Peran B — Mitra Pemilik Usaha (Penjual UMKM)</strong>
+                <p>Pengelola warung/kantin UMKM yang membutuhkan kemudahan memasang pin lokasi usaha, memperbarui status buka/tutup secara mandiri, serta mengelola menu dan harga.</p>
+              </div>
+            </div>
+
+            <h4 class="sub-heading">Pembagian Kontribusi Anggota Kelompok</h4>
+            <ul class="editorial-list">
+              <li><strong>Nabil Sunu W. (254311058):</strong> Sketsa <em>Crazy Brainstorming</em>, revisi percabangan <em>Wireflow Search Bar</em>, perancangan <em>UI Kit</em>, pembuatan 49 layar <em>High-Fidelity</em>, dan pelaksanaan <em>usability testing</em> lapangan.</li>
+              <li><strong>Kirana &amp; Lintang:</strong> Riset observasi pengguna segmen <em>Customer</em> serta pengelompokan temuan pada <em>Affinity Diagram</em>.</li>
+              <li><strong>Ari, Syahira, &amp; Ardi:</strong> Riset kebutuhan segmen <em>Penjual UMKM</em> dan penyusunan alur modul pengelolaan profil warung.</li>
+              <li><strong>Syafiq:</strong> Perumusan pertanyaan <em>How Might We</em>, evaluasi fitur rating/ulasan, dan pemetaan matriks <em>Prioritization Idea</em>.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02. EMPATHIZE ==================== -->
+    <section class="chapter-section chapter-tinted" id="empathize">
+      <div class="container">
+        <div class="chapter-header">
+          <div class="chapter-meta">
+            <span class="chapter-num">BAB 02</span>
+            <span class="chapter-line"></span>
+            <span class="chapter-tag">OBSERVASI &amp; PEMAHAMAN PENGGUNA</span>
+          </div>
+          <h2>Empathize</h2>
+          <p class="chapter-lead">Menggali hambatan, kebiasaan, dan ekspektasi nyata dari pembeli kuliner maupun pelaku usaha UMKM lokal.</p>
+        </div>
+
+        <div class="three-col-editorial">
+          <article class="paper-card">
+            <span class="eyebrow-ink">Partisipan &amp; Metode</span>
+            <h3>Pengumpulan Data Lapangan</h3>
+            <p>
+              Kelompok melakukan wawancara singkat dan pencatatan observasi pengalaman penggunaan aplikasi peta kuliner terhadap dua segmen partisipan: <strong>Pembeli Kuliner (Customer)</strong> dari kalangan mahasiswa/warga lokal serta <strong>Pelaku Usaha (Penjual UMKM)</strong>.
+            </p>
+            <p>
+              Seluruh hasil pengamatan dicatat dalam bentuk kartu observasi terpisah berdasarkan peran untuk menangkap perbedaan kebutuhan sebelum, saat, dan sesudah transaksi kuliner.
+            </p>
+            <a href="https://www.figma.com/design/WM1cCWj03K5aDt9BFs3aao/Empathize-Kelompok-5---Gande-Maps?node-id=164-3&p=f&t=TBmPGARThSZISTzy-0" target="_blank" rel="noopener noreferrer" class="editorial-link">
+              Buka Papan Observasi Empathize di Figma ↗
+            </a>
+          </article>
+
+          <article class="paper-card">
+            <span class="eyebrow-pandan">Temuan Pembeli (Customer)</span>
+            <h3>Verifikasi Ketat Sebelum Datang</h3>
+            <ul class="editorial-list">
+              <li><strong>Kecewa Status Buka/Tutup Keliru:</strong> Pengguna pernah mendatangi warung yang ternyata sudah tutup meski di aplikasi peta tercatat masih buka.</li>
+              <li><strong>Kebiasaan <em>Cross-Check</em> Menyeluruh:</strong> Sebelum berangkat, pembeli selalu mengecek foto makanan, harga menu (sensitif bujet mahasiswa), rating ulasan, jam operasional, dan patokan rute.</li>
+              <li><strong>Kebutuhan Filter Cepat:</strong> Pembeli membutuhkan penyaringan jarak terdekat, harga termurah, kategori makanan, dan dukungan pembayaran non-tunai (QRIS).</li>
+            </ul>
+          </article>
+
+          <article class="paper-card">
+            <span class="eyebrow-terakota">Temuan Penjual (UMKM)</span>
+            <h3>Kebutuhan Profil Usaha Terstandar</h3>
+            <ul class="editorial-list">
+              <li><strong>Lokasi Usaha Tersembunyi:</strong> Warung UMKM di sekitar area kampus atau jalan lingkungan sering sulit ditemukan pelanggan karena pin peta belum akurat.</li>
+              <li><strong>Minim Sarana Pembaruan Status:</strong> Penjual membutuhkan tombol cepat untuk memperbarui status buka/tutup, jam operasional, foto menu, harga, dan kontak WhatsApp.</li>
+              <li><strong>Aspirasi Umpan Balik:</strong> Pemilik warung menginginkan fitur rating dan ulasan terverifikasi sebagai bahan evaluasi kualitas layanan.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="synthesis-note mt-28">
+          <span class="note-badge">BENANG MERAH KE BAB 03</span>
+          <p><strong>Dasar Keputusan ke Fase Define:</strong> Temuan irisan antara kebutuhan pembeli akan kepastian informasi pra-kunjungan dan kebutuhan penjual akan profil usaha yang lengkap diangkat sebagai fondasi utama pada tahap <em>Define</em>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03. DEFINE ==================== -->
+    <section class="chapter-section" id="define">
+      <div class="container">
+        <div class="chapter-header">
+          <div class="chapter-meta">
+            <span class="chapter-num">BAB 03</span>
+            <span class="chapter-line"></span>
+            <span class="chapter-tag">SINTESIS RISET &amp; ARSITEKTUR INFORMASI</span>
+          </div>
+          <h2>Define</h2>
+          <p class="chapter-lead">Pengolahan kartu observasi melalui Affinity Mapping, penetapan Main Problem, perumusan How Might We, serta pemetaan Information Architecture.</p>
+        </div>
+
+        <div class="asymmetric-grid mb-40">
+          <figure class="archival-plate">
+            <div class="plate-header">
+              <span>FIG. 01 — AFFINITY DIAGRAM</span>
+              <button class="plate-zoom-btn" data-zoom="assets/define-affinity.jpg" data-caption="Affinity Diagram (Tahap Define): Pengelompokan kartu observasi pembeli dan penjual UMKM menjadi 10 klaster wawasan, dengan sorotan kotak biru pada Main Problem.">
+                Perbesar Gambar ⤢
+              </button>
+            </div>
+            <div class="plate-media" data-zoom="assets/define-affinity.jpg" data-caption="Affinity Diagram (Tahap Define): Pengelompokan kartu observasi pembeli dan penjual UMKM menjadi 10 klaster wawasan, dengan sorotan kotak biru pada Main Problem.">
+              <img src="assets/define-affinity.jpg" alt="Affinity Diagram Define Problem Statement Gande Maps" />
+            </div>
+            <figcaption>
+              <strong>Affinity Diagram Tahap Define:</strong> Klaster kolom pertama (kotak biru) ditetapkan sebagai <em>Main Problem</em> karena merangkum 7 temuan paling krusial dari pembeli dan penjual UMKM.
+            </figcaption>
+          </figure>
+
+          <div class="editorial-stack">
+            <article class="paper-card">
+              <span class="eyebrow-ink">Alasan Pemilihan Masalah Prioritas</span>
+              <h3>Fokus pada Akurasi &amp; Kelengkapan Informasi</h3>
+              <p>
+                Dari 10 klaster wawasan yang terbentuk pada papan <strong>Affinity Mapping</strong>, kelompok memprioritaskan klaster pertama karena merupakan titik penentu utama keputusan pengguna: apabila pengguna ragu apakah warung sedang buka atau tidak mengetahui kisaran harga menunya, pengguna akan membatalkan niat berkunjung.
+              </p>
+            </article>
+
+            <article class="ink-statement-card">
+              <span class="statement-kicker">MAIN PROBLEM STATEMENT &amp; HOW MIGHT WE</span>
+              <h3>Rumusan Masalah Utama</h3>
+              <blockquote class="serif-pullquote">
+                “User membutuhkan informasi tempat makan UMKM yang akurat dan lengkap—mencakup status buka/tutup real-time, jam operasional, daftar menu beserta harga, ulasan terverifikasi, dan panduan rute—sebelum memutuskan datang ke lokasi.”
+              </blockquote>
+              <h4>Pertanyaan How Might We (HMW)</h4>
+              <ul class="ink-list">
+                <li><strong>HMW #1:</strong> Bagaimana kita menyajikan status buka/tutup, jam operasional, dan rincian harga menu warung UMKM agar langsung terbaca dalam satu pandangan?</li>
+                <li><strong>HMW #2:</strong> Bagaimana kita membantu pengguna menyaring warung UMKM terdekat berdasarkan kategori hidangan, anggaran, dan fasilitas pembayaran?</li>
+                <li><strong>HMW #3:</strong> Bagaimana kita menyediakan panduan rute serta fitur ulasan terverifikasi yang menghubungkan pembeli dan mitra UMKM?</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Information Architecture -->
+        <div class="asymmetric-grid reverse">
+          <article class="paper-card">
+            <span class="eyebrow-pandan">Struktur Navigasi Sistem</span>
+            <h3>Information Architecture (IA)</h3>
+            <p>
+              Untuk memastikan seluruh kebutuhan informasi dari <em>Main Problem</em> terorganisasi secara logis tanpa membingungkan pengguna, kelompok menyusun <strong>Information Architecture</strong> hierarkis yang berpusat pada <strong>Homepage</strong> dan bercabang ke dalam <strong>6 area fungsional utama</strong>:
+            </p>
+            <ul class="editorial-list">
+              <li><strong>1. Halaman Autentikasi:</strong> Login, Lupa Password, Registrasi Akun, dan Verifikasi Kode OTP.</li>
+              <li><strong>2. Halaman Pencarian (Alur Inti):</strong> Hasil Pencarian → Informasi Resto/Warung → cabang ke <em>Halaman Rating</em>, <em>Informasi Aplikasi Terintegrasi</em>, dan <em>Rute ke Resto</em>.</li>
+              <li><strong>3. Halaman History:</strong> Riwayat kunjungan dilengkapi akses cepat ke <em>Fitur Ulasan</em> dan <em>Hasil Filtering</em>.</li>
+              <li><strong>4. Halaman Favorite:</strong> Koleksi warung simpanan pengguna dengan penyaringan cepat.</li>
+              <li><strong>5. Halaman Account:</strong> Pengelolaan profil pengguna serta jalur pendaftaran mitra (<em>Daftar Sebagai Penjual → Form Daftar Usaha</em>).</li>
+              <li><strong>6. Halaman Penjual (Mitra UMKM):</strong> Pop-up hubungkan ke aplikasi, <em>Tambah Menu</em>, dan <em>Edit Menu</em>.</li>
+            </ul>
+          </article>
+
+          <figure class="archival-plate">
+            <div class="plate-header">
+              <span>FIG. 02 — INFORMATION ARCHITECTURE</span>
+              <button class="plate-zoom-btn" data-zoom="assets/information-architecture.jpg" data-caption="Information Architecture Gande Maps: Hierarki struktur halaman dari Homepage menuju 6 modul utama (Autentikasi, Pencarian, History, Favorite, Account, dan Penjual).">
+                Perbesar Gambar ⤢
+              </button>
+            </div>
+            <div class="plate-media" data-zoom="assets/information-architecture.jpg" data-caption="Information Architecture Gande Maps: Hierarki struktur halaman dari Homepage menuju 6 modul utama (Autentikasi, Pencarian, History, Favorite, Account, dan Penjual).">
+              <img src="assets/information-architecture.jpg" alt="Information Architecture Gande Maps" />
+            </div>
+            <figcaption>
+              <strong>Information Architecture (IA):</strong> Peta hierarki navigasi yang menjadi cetak biru penyusunan <em>wireflow</em> kelompok dan struktur menu bawah aplikasi.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04. IDEATE ==================== -->
+    <section class="chapter-section chapter-tinted" id="ideate">
+      <div class="container">
+        <div class="chapter-header">
+          <div class="chapter-meta">
+            <span class="chapter-num">BAB 04</span>
+            <span class="chapter-line"></span>
+            <span class="chapter-tag">CRAZY BRAINSTORMING &amp; MATRIKS PRIORITAS</span>
+          </div>
+          <h2>Ideate</h2>
+          <p class="chapter-lead">Eksplorasi sketsa cepat Crazy Brainstorming dan pemeringkatan 14 ide solusi menggunakan matriks Impact vs. Effort.</p>
+        </div>
+
+        <div class="two-col-editorial mb-32">
+          <figure class="archival-plate">
+            <div class="plate-header">
+              <span>FIG. 03 — CRAZY BRAINSTORMING (NABIL)</span>
+              <button class="plate-zoom-btn" data-zoom="assets/crazy-brainstorming-nabil.jpg" data-caption="Sketsa Crazy Brainstorming oleh Nabil Sunu W. (254311058): Eksplorasi tata letak awal 4 layar inti (Halaman Pencarian, Detail Tempat, Rating Tempat, dan Dashboard Penjual) dengan tanda centang seleksi pada konsep terpilih.">
+                Perbesar Gambar ⤢
+              </button>
+            </div>
+            <div class="plate-media" data-zoom="assets/crazy-brainstorming-nabil.jpg" data-caption="Sketsa Crazy Brainstorming oleh Nabil Sunu W. (254311058): Eksplorasi tata letak awal 4 layar inti (Halaman Pencarian, Detail Tempat, Rating Tempat, dan Dashboard Penjual) dengan tanda centang seleksi pada konsep terpilih.">
+              <img src="assets/crazy-brainstorming-nabil.jpg" alt="Sketsa Crazy Brainstorming Nabil Sunu W 254311058" />
+            </div>
+            <figcaption>
+              <strong>Sketsa Crazy Brainstorming (Nabil Sunu W. — 254311058):</strong> Eksplorasi konsep visual awal untuk <em>Halaman Pencarian</em> (✓), <em>Detail Tempat</em> (✓✓), <em>Rating Tempat</em>, dan <em>Dashboard Penjual</em> (toggle Buka/Tutup &amp; jam operasional).
+            </figcaption>
+          </figure>
+
+          <figure class="archival-plate">
+            <div class="plate-header">
+              <span>FIG. 04 — PRIORITIZATION MATRIX</span>
+              <button class="plate-zoom-btn" data-zoom="assets/ideate-prioritization.jpg" data-caption="Matriks Prioritization Idea (Tahap Ideate): Pemetaan 14 ide dari sesi How Might We ke dalam 4 kuadran (Quick Wins, Big Bets, Fill-Ins, dan Tunda).">
+                Perbesar Gambar ⤢
+              </button>
+            </div>
+            <div class="plate-media" data-zoom="assets/ideate-prioritization.jpg" data-caption="Matriks Prioritization Idea (Tahap Ideate): Pemetaan 14 ide dari sesi How Might We ke dalam 4 kuadran (Quick Wins, Big Bets, Fill-Ins, dan Tunda).">
+              <img src="assets/ideate-prioritization.jpg" alt="Matriks Prioritization Idea Gande Maps" />
+            </div>
+            <figcaption>
+              <strong>Matriks Prioritization Idea:</strong> Pemeringkatan 14 ide diskusi kelompok berdasarkan dampak pengguna (<em>Impact</em>) dan upaya pengerjaan (<em>Effort</em>).
+            </figcaption>
+          </figure>
+        </div>
+
+        <article class="paper-card">
+          <div class="card-row-head">
+            <div>
+              <span class="eyebrow-pandan">Keputusan Pemilihan Solusi</span>
+              <h3>Keterkaitan Ide Terpilih dengan Rumusan Masalah</h3>
+            </div>
+            <a href="https://www.figma.com/design/WM1cCWj03K5aDt9BFs3aao/Empathize-Kelompok-5---Gande-Maps?node-id=823-1424&p=f&t=TBmPGARThSZISTzy-0" target="_blank" rel="noopener noreferrer" class="btn-tactile-secondary sm-btn">
+              Buka Board Crazy Brainstorming di Figma ↗
+            </a>
+          </div>
+
+          <div class="three-col-editorial mt-20">
+            <div class="qw-box">
+              <span class="qw-badge">QUICK WINS #14</span>
+              <strong>Sistem Rating &amp; Ulasan Terverifikasi</strong>
+              <p>Menjawab kebutuhan validasi kualitas rasa dan porsi warung UMKM sebelum pembeli datang, lengkap dengan form unggah foto dan tag penilaian cepat.</p>
+            </div>
+            <div class="qw-box">
+              <span class="qw-badge">QUICK WINS #10 &amp; #11</span>
+              <strong>Filter Kategori &amp; Bilah Pencarian Beranda</strong>
+              <p>Menempatkan chip kategori makanan dan tombol filter langsung di sebelah kolom pencarian agar pengguna dapat menyaring jenis kuliner dan harga dalam hitungan detik.</p>
+            </div>
+            <div class="qw-box">
+              <span class="qw-badge">QUICK WINS #9, #12, #8</span>
+              <strong>Integrasi Rute Peta &amp; Kontrol Mitra UMKM</strong>
+              <p>Menghubungkan halaman detail warung langsung dengan navigasi rute peta, kontak WhatsApp penjual, serta dashboard login mitra untuk mengubah status buka/tutup secara mandiri.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 05. PROTOTYPE ==================== -->
+    <section class="chapter-section" id="prototype">
+      <div class="container">
+        <div class="chapter-header">
+          <div class="chapter-meta">
+            <span class="chapter-num">BAB 05</span>
+            <span class="chapter-line"></span>
+            <span class="chapter-tag">WIREFLOW, UI KIT &amp; 49 LAYAR HIGH-FIDELITY</span>
+          </div>
+          <h2>Prototype</h2>
+          <p class="chapter-lead">Transformasi dari Wireflow Kelompok dan Gande Maps UI Kit menjadi 49 layar antarmuka high-fidelity lintas peran pembeli dan mitra UMKM.</p>
+        </div>
+
+        <!-- Wireflow & UI Kit Plates -->
+        <div class="two-col-editorial mb-36">
+          <figure class="archival-plate">
+            <div class="plate-header">
+              <span>FIG. 05 — WIREFLOW KELOMPOK</span>
+              <button class="plate-zoom-btn" data-zoom="assets/wireflow-kelompok.jpg" data-caption="Wireflow Kelompok Gande Maps: Memetakan alur navigasi lintas layar dan titik percabangan keputusan (decision diamonds) pada 5 modul utama.">
+                Perbesar Gambar ⤢
+              </button>
+            </div>
+            <div class="plate-media" data-zoom="assets/wireflow-kelompok.jpg" data-caption="Wireflow Kelompok Gande Maps: Memetakan alur navigasi lintas layar dan titik percabangan keputusan (decision diamonds) pada 5 modul utama.">
+              <img src="assets/wireflow-kelompok.jpg" alt="Wireflow Kelompok Gande Maps" />
+            </div>
+            <figcaption>
+              <strong>Wireflow Kelompok (Low-Fidelity Screenflow):</strong> Kerangka struktur navigasi 5 modul beserta percabangan keputusan (<em>decision diamonds</em>). <a href="https://www.figma.com/design/WM1cCWj03K5aDt9BFs3aao/Empathize-Kelompok-5---Gande-Maps?node-id=445-185&p=f&t=TBmPGARThSZISTzy-0" target="_blank" rel="noopener noreferrer" class="editorial-link inline">Buka Low-Fi Figma ↗</a>
+            </figcaption>
+          </figure>
+
+          <figure class="archival-plate">
+            <div class="plate-header">
+              <span>FIG. 06 — GANDE MAPS UI KIT</span>
+              <button class="plate-zoom-btn" data-zoom="assets/ui-kit.jpg" data-caption="Gande Maps UI Kit: Sistem warna semantik (Primary Daun Pisang & Pandan, Neutral Arang & Cobek, Secondary Kunyit & Rempah, Accent Cabai & Terakota), tipografi Unbounded & Playfair Display, ikonografi kuliner, serta komponen atomik.">
+                Perbesar Gambar ⤢
+              </button>
+            </div>
+            <div class="plate-media" data-zoom="assets/ui-kit.jpg" data-caption="Gande Maps UI Kit: Sistem warna semantik (Primary Daun Pisang & Pandan, Neutral Arang & Cobek, Secondary Kunyit & Rempah, Accent Cabai & Terakota), tipografi Unbounded & Playfair Display, ikonografi kuliner, serta komponen atomik.">
+              <img src="assets/ui-kit.jpg" alt="Gande Maps UI Kit" />
+            </div>
+            <figcaption>
+              <strong>Gande Maps UI Kit:</strong> Standar sistem desain berbasis palet warna semantik kuliner lokal, tipografi <em>Unbounded ExtraBold</em> &amp; <em>Playfair Display</em>, dan komponen kartu reusable.
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Interactive Design System Color Token Strip (Human Craft Detail) -->
+        <div class="token-strip mb-36">
+          <div class="token-strip-head">
+            <div>
+              <span class="eyebrow-ink">TOKEN WARNA SEMANTIK UI KIT</span>
+              <h4>Palet Identitas Kuliner Nusantara (Klik untuk Salin Kode Hex)</h4>
+            </div>
+            <span class="copy-feedback" id="copyFeedback">Siap disalin</span>
+          </div>
+          <div class="swatch-row">
+            <button class="swatch-card" data-hex="#5C913B">
+              <span class="swatch-chip" style="background:#5C913B;"></span>
+              <div><strong>Daun Pandan</strong><small>#5C913B • Status Buka &amp; Aksi</small></div>
+            </button>
+            <button class="swatch-card" data-hex="#1F2734">
+              <span class="swatch-chip" style="background:#1F2734;"></span>
+              <div><strong>Arang &amp; Cobek</strong><small>#1F2734 • Kontras Utama</small></div>
+            </button>
+            <button class="swatch-card" data-hex="#D49B2A">
+              <span class="swatch-chip" style="background:#D49B2A;"></span>
+              <div><strong>Kunyit &amp; Rempah</strong><small>#D49B2A • Rating &amp; Sorotan</small></div>
+            </button>
+            <button class="swatch-card" data-hex="#C84B31">
+              <span class="swatch-chip" style="background:#C84B31;"></span>
+              <div><strong>Cabai &amp; Terakota</strong><small>#C84B31 • Status Tutup &amp; Alert</small></div>
+            </button>
+            <button class="swatch-card" data-hex="#FAF8F5">
+              <span class="swatch-chip" style="background:#FAF8F5; border:1px solid #ccc;"></span>
+              <div><strong>Kertas Hangat</strong><small>#FAF8F5 • Kanvas Latar</small></div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive 8-Step Scenario Walkthrough with Annotated Hotspots -->
+        <div class="walkthrough-sheet mb-36">
+          <div class="ws-header">
+            <div>
+              <span class="eyebrow-pandan">SIMULASI ALUR LAYAR DEMI LAYAR</span>
+              <h3>Skenario Utama: Pencarian hingga Verifikasi Warung UMKM</h3>
+              <p>Pilih tahapan di bawah untuk meninjau layar ekspor Figma, tindakan pengguna, serta alasan keputusan desain di balik setiap langkah.</p>
+            </div>
+            <div class="ws-tabs" id="scenarioTabs" role="tablist">
+              <button class="ws-tab active" data-step="0">01. Home Peta</button>
+              <button class="ws-tab" data-step="1">02. Search Bar</button>
+              <button class="ws-tab" data-step="2">03. Filter Sheet</button>
+              <button class="ws-tab" data-step="3">04. Hasil Pencarian</button>
+              <button class="ws-tab" data-step="4">05. Peta Full Pin</button>
+              <button class="ws-tab" data-step="5">06. Detail Warung</button>
+              <button class="ws-tab" data-step="6">07. Navigasi Rute</button>
+              <button class="ws-tab" data-step="7">08. Ulasan &amp; Rating</button>
+            </div>
+          </div>
+
+          <div class="ws-body">
+            <div class="ws-device">
+              <div class="handset-speaker"></div>
+              <img id="scenarioImg" src="assets/screens/2.1_Home_Peta_Kuliner_1.png" alt="Preview Layar Skenario Gande Maps" />
+            </div>
+
+            <div class="ws-narrative">
+              <span class="code-stamp" id="scenarioCode">LAYAR 2.1 • HOME PETA KULINER</span>
+              <h4 id="scenarioTitle">Beranda Peta Kuliner &amp; Kategori Cepat</h4>
+              <p id="scenarioDesc">
+                Menampilkan peta interaktif wilayah Kota Madiun dengan pin lokasi warung UMKM terdekat, bilah pencarian utama di bagian atas, chip kategori cepat (<em>Soto &amp; Bakso</em>, <em>Kopi</em>, <em>Jajanan</em>, <em>Terdekat</em>), serta kartu rekomendasi sekitar.
+              </p>
+
+              <div class="ws-spec-grid">
+                <div class="ws-spec-box">
+                  <strong>Tindakan Pengguna</strong>
+                  <span id="scenarioAction">Mengetuk bilah pencarian (“Cari soto, rawon, kopi UMKM...”) atau memilih chip kategori cepat di bawah kolom pencarian.</span>
+                </div>
+                <div class="ws-spec-box">
+                  <strong>Alasan Keputusan Desain</strong>
+                  <span id="scenarioReason">Menerapkan ide Quick Wins #10 &amp; #11 agar pengguna langsung dapat memfilter jenis kuliner sejak detik pertama membuka aplikasi tanpa masuk ke menu berlapis.</span>
+                </div>
+              </div>
+
+              <div class="ws-controls">
+                <button class="btn-tactile-secondary sm-btn" id="prevStepBtn">← Layar Sebelumnya</button>
+                <span class="ws-counter" id="stepCounter">01 / 08</span>
+                <button class="btn-tactile-primary sm-btn" id="nextStepBtn">Layar Berikutnya →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 49-Screen Interactive Gallery Explorer -->
+        <div class="gallery-sheet mb-36">
+          <div class="gs-top">
+            <div>
+              <span class="eyebrow-terakota">ARSIP EKSPOR LENGKAP • 49 FRAME FIGMA</span>
+              <h3>Galeri Eksplorasi Seluruh 49 Layar Prototipe</h3>
+              <p>Filter berdasarkan 5 modul atau ketik nama layar untuk mencari. Klik layar mana saja untuk membuka pratinjau penuh dengan navigasi geser.</p>
+            </div>
+            <div class="gs-search-box">
+              <input type="text" id="screenSearchInput" class="gs-input" placeholder="Cari layar (mis. Detail, Mitra, OTP, Filter)..." aria-label="Cari layar prototipe" />
+            </div>
+          </div>
+
+          <div class="gs-tabs" id="galleryTabs">
+            <button class="gs-tab active" data-mod="all">Semua Modul (49)</button>
+            <button class="gs-tab" data-mod="auth">01 Autentikasi (14)</button>
+            <button class="gs-tab" data-mod="search">02 Search &amp; Peta (16)</button>
+            <button class="gs-tab" data-mod="history">03 History &amp; Favorit (3)</button>
+            <button class="gs-tab" data-mod="account">04 Account (7)</button>
+            <button class="gs-tab" data-mod="seller">05 Mitra Penjual UMKM (9)</button>
+          </div>
+
+          <div class="screens-grid-49" id="screensGrid"></div>
+        </div>
+
+        <!-- Master Canvas + Direct Figma Prototype Launchpad (No Video) -->
+        <figure class="archival-plate">
+          <div class="plate-header">
+            <span>FIG. 07 — MASTER ARCHITECTURE CANVAS (SELURUH 5 MODUL)</span>
+            <button class="plate-zoom-btn" data-zoom="assets/all-flows-canvas.jpg" data-caption="Arsitektur Keseluruhan Alur Prototipe High-Fidelity Gande Maps mencakup 5 Modul Utama (Autentikasi, Search Bar & Peta, History & Favorit, Account, dan Mitra Penjual UMKM).">
+              Perbesar Master Canvas ⤢
+            </button>
+          </div>
+          <div class="plate-media" data-zoom="assets/all-flows-canvas.jpg" data-caption="Arsitektur Keseluruhan Alur Prototipe High-Fidelity Gande Maps mencakup 5 Modul Utama (Autentikasi, Search Bar & Peta, History & Favorit, Account, dan Mitra Penjual UMKM).">
+            <img src="assets/all-flows-canvas.jpg" alt="Master Canvas Alur High-Fidelity Gande Maps" />
+          </div>
+          <figcaption class="plate-footer-flex">
+            <div>
+              <strong>Master Canvas Alur Prototipe High-Fidelity:</strong> Visualisasi menyeluruh keterhubungan antarlayar lintas 5 modul aplikasi (<em>Autentikasi</em>, <em>Search &amp; Peta</em>, <em>History &amp; Favorit</em>, <em>Account</em>, dan <em>Mitra Penjual UMKM</em>).
+            </div>
+            <a href="https://www.figma.com/design/D5GS6HMcO26UZ2KGDI54Wv/GANDEEE-Nabil?node-id=0-1&t=hppoz63JgoKEBzzP-1" target="_blank" rel="noopener noreferrer" class="btn-tactile-primary sm-btn">
+              Coba Prototipe Interaktif di Figma ↗
+            </a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ==================== 06. TEST ==================== -->
+    <section class="chapter-section chapter-tinted" id="test">
+      <div class="container">
+        <div class="chapter-header">
+          <div class="chapter-meta">
+            <span class="chapter-num">BAB 06</span>
+            <span class="chapter-line"></span>
+            <span class="chapter-tag">PENGUJIAN LAPANGAN &amp; ITERASI DESAIN</span>
+          </div>
+          <h2>Test &amp; Perbandingan Revisi</h2>
+          <p class="chapter-lead">Dokumentasi pelaksanaan Usability Testing langsung bersama mitra kantin UMKM lokal serta perbandingan interaktif desain sebelum dan sesudah usulan perbaikan.</p>
+        </div>
+
+        <div class="asymmetric-grid mb-36">
+          <figure class="archival-plate">
+            <div class="plate-header">
+              <span>FIG. 08 — USABILITY TESTING LAPANGAN (PARTISIPAN P1)</span>
+              <button class="plate-zoom-btn" data-zoom="assets/usability-test-ibu-putri.jpg" data-caption="Dokumentasi Usability Testing Lapangan: Partisipan P1 (Ibu Putri — perwakilan mitra pengelola kantin UMKM lokal) menguji langsung prototipe Gande Maps melalui perangkat smartphone di lokasi usaha kuliner (kontak pribadi pada spanduk latar disamarkan sesuai etika privasi pengujian).">
+                Perbesar Foto ⤢
+              </button>
+            </div>
+            <div class="plate-media" data-zoom="assets/usability-test-ibu-putri.jpg" data-caption="Dokumentasi Usability Testing Lapangan: Partisipan P1 (Ibu Putri — perwakilan mitra pengelola kantin UMKM lokal) menguji langsung prototipe Gande Maps melalui perangkat smartphone di lokasi usaha kuliner (kontak pribadi pada spanduk latar disamarkan sesuai etika privasi pengujian).">
+              <img src="assets/usability-test-ibu-putri.jpg" alt="Dokumentasi Usability Testing Gande Maps bersama Ibu Putri di Kantin UMKM" />
+            </div>
+            <figcaption>
+              <strong>Dokumentasi Usability Testing Lapangan:</strong> Partisipan P1 (Ibu Putri — mitra pengelola kantin UMKM) menguji langsung keterbacaan peta beranda dan alur informasi warung pada perangkat <em>smartphone</em>. <em>(Informasi kontak pada latar disamarkan sesuai ketentuan privasi).</em>
+            </figcaption>
+          </figure>
+
+          <div class="editorial-stack">
+            <article class="paper-card">
+              <span class="eyebrow-pandan">Pelaksanaan Usability Testing</span>
+              <h3>Peserta, Skenario Tugas &amp; Pencatatan Hasil</h3>
+              <ul class="editorial-list">
+                <li><strong>Profil &amp; Jumlah Peserta:</strong> Pengujian dilakukan secara tatap muka langsung di lokasi kantin UMKM bersama <strong>Partisipan P1 (Ibu Putri — pengelola kantin/pelaku usaha kuliner UMKM lokal)</strong> untuk menguji kejelasan tampilan peta beranda, keterbacaan informasi warung, dan kesesuaian fitur mitra penjual, dilengkapi pengujian skenario pencarian bersama perwakilan pengguna mahasiswa (<strong>P2–P3</strong>).</li>
+                <li><strong>Skenario Tugas yang Diberikan:</strong>
+                  <br />1) <em>Tugas Eksplorasi &amp; Verifikasi:</em> Menemukan warung kuliner terdekat pada peta beranda (<em>Layar 2.1</em>), memeriksa status buka/tutup serta daftar harga menu pada halaman detail (<em>Detail Warung</em>), dan membuka panduan rute.
+                  <br />2) <em>Tugas Evaluasi Profil UMKM:</em> Meninjau tampilan informasi jam operasional, menu andalan, dan status buka/tutup dari sudut pandang pemilik kantin UMKM.</li>
+                <li><strong>Metode Pencatatan:</strong> Observasi langsung saat partisipan mengoperasikan prototipe di ponsel (<em>think-aloud</em>), pencatatan keberhasilan penyelesaian tugas, titik keraguan visual, serta masukan verbal pasca-sesi.</li>
+              </ul>
+            </article>
+
+            <article class="paper-card">
+              <span class="eyebrow-terakota">Temuan Utama &amp; Masukan Pengujian</span>
+              <h3>Apa yang Berhasil &amp; Apa yang Perlu Ditingkatkan?</h3>
+              <div class="findings-pair">
+                <div class="finding-card f-pass">
+                  <strong>✓ Tugas Berhasil Diselesaikan</strong>
+                  <p>Partisipan langsung mengenali pin lokasi pada peta beranda dan kartu rekomendasi warung di bagian bawah layar karena kontras warna gelap-hijau yang jelas serta ikon kategori yang mudah dipahami.</p>
+                </div>
+                <div class="finding-card f-improve">
+                  <strong>! Kesulitan &amp; Masukan Partisipan</strong>
+                  <p>Saat mencoba menyaring daftar warung pada layar <em>Hasil Pencarian</em>, pengguna merasa status filter yang sedang aktif kurang terlihat dan perlu langkah berulang jika ingin menghapus filter; selain itu disarankan agar kontras label jarak/jam buka tetap tajam saat digunakan di lingkungan warung yang terang.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Interactive Before vs. After Comparison Slider -->
+        <div class="comparator-sheet">
+          <div class="comp-head">
+            <div>
+              <span class="eyebrow-ink">FIG. 09 — PERBANDINGAN INTERAKTIF ITERASI DESAIN</span>
+              <h3>Sebelum Revisi vs. Usulan Revisi Pasca-Uji</h3>
+              <p>Geser pegangan vertikal di tengah layar ponsel untuk membandingkan layar <em>Hasil Pencarian</em> sebelum dan sesudah penambahan lencana filter aktif (<strong>Filter • 3</strong>) serta tombol <strong>Reset ✕</strong> satu ketukan <em>(status perbaikan masih berupa usulan iterasi pasca-uji)</em>.</p>
+            </div>
+            <div class="comp-presets">
+              <button class="comp-btn" data-pos="0">Sebelum Revisi</button>
+              <button class="comp-btn active" data-pos="50">50 / 50 Split</button>
+              <button class="comp-btn" data-pos="100">Usulan Revisi</button>
+            </div>
+          </div>
+
+          <div class="comp-stage">
+            <div class="comp-note">
+              <span class="tag-before">SEBELUM REVISI</span>
+              <h4>Bilah Filter Tanpa Indikator Status</h4>
+              <p>Pada versi awal layar <em>Hasil Pencarian</em>, pengguna tidak melihat berapa banyak filter yang sedang aktif dan harus masuk kembali ke panel filter untuk mengatur ulang pencarian.</p>
+            </div>
+
+            <div class="comp-slider" id="baSliderBox">
+              <img src="assets/test-before.png" alt="Layar Hasil Pencarian Sebelum Revisi" class="comp-base" />
+              <div class="comp-overlay" id="baOverlay" style="width: 50%;">
+                <img src="assets/test-after.png" alt="Layar Hasil Pencarian Usulan Revisi" />
+              </div>
+              <div class="comp-line" id="baDivider" style="left: 50%;">
+                <span class="comp-knob">⇄</span>
+              </div>
+              <span class="comp-pill-left">SEBELUM</span>
+              <span class="comp-pill-right">USULAN REVISI</span>
+            </div>
+
+            <div class="comp-note comp-note-after">
+              <span class="tag-after">USULAN REVISI (ITERASI)</span>
+              <h4>Active Filter Badge &amp; One-Tap Reset</h4>
+              <p>Menambahkan penghitung filter aktif (<strong>Filter • 3</strong>), pil <strong>Reset ✕</strong> satu ketukan, serta chip kriteria aktif (<em>&lt; Rp 15rb</em>, <em>QRIS ✓</em>) langsung di bilah atas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 07. REFLEKSI & HASIL AKHIR ==================== -->
+    <section class="chapter-section" id="refleksi">
+      <div class="container">
+        <div class="chapter-header">
+          <div class="chapter-meta">
+            <span class="chapter-num">BAB 07</span>
+            <span class="chapter-line"></span>
+            <span class="chapter-tag">SINTESIS CAPAIAN &amp; PEMBELAJARAN</span>
+          </div>
+          <h2>Refleksi dan Hasil Akhir</h2>
+          <p class="chapter-lead">Ringkasan hasil rancangan akhir, contoh perubahan keputusan desain berbasis riset, serta rencana pengembangan selanjutnya.</p>
+        </div>
+
+        <div class="three-col-editorial">
+          <article class="paper-card">
+            <span class="eyebrow-pandan">Ringkasan Hasil Rancangan</span>
+            <h3>Prototipe Utuh 49 Layar &amp; UI Kit</h3>
+            <p>
+              Proyek <strong>Gande Maps</strong> berhasil mewujudkan solusi terpadu berjumlah <strong>49 layar high-fidelity</strong> yang mencakup alur lengkap <strong>Penjelajah Kuliner</strong> (pencarian cerdas, filter berlapis, detail warung terverifikasi, panduan rute, ulasan terverifikasi, riwayat &amp; favorit) maupun <strong>Mitra Penjual UMKM</strong> (pengaturan status buka/tutup real-time, pengelolaan menu &amp; harga, verifikasi titik lokasi, dan balasan ulasan).
+            </p>
+          </article>
+
+          <article class="paper-card">
+            <span class="eyebrow-terakota">Perubahan Keputusan Desain</span>
+            <h3>Dari Daftar Polos ke Kartu Verifikasi</h3>
+            <p>
+              <strong>Perubahan Nyata dari Riset ke Prototipe:</strong> Pada sketsa awal <em>Crazy Brainstorming</em> dan <em>wireflow</em> kelompok, layar detail warung hanya menampilkan daftar baris menu sederhana tanpa penanda operasional yang mencolok. Berdasarkan temuan <em>Empathize</em> mengenai kekecewaan pembeli terhadap status tutup yang keliru, struktur layar <strong>Detail Warung</strong> dirombak total dengan menempatkan pil status hijau kontras tinggi <strong>BUKA</strong>, lencana <strong>HALAL LOKAL</strong>, dan <strong>QRIS UMKM</strong> di bagian paling atas (<em>above the fold</em>) diikuti kartu menu berharga jelas dan tombol ganda <strong>BUKA PETA</strong> serta <strong>MULAI RUTE</strong>.
+            </p>
+          </article>
+
+          <article class="paper-card">
+            <span class="eyebrow-ink">Pelajaran &amp; Pengembangan</span>
+            <h3>Evaluasi Proses Design Thinking</h3>
+            <p>
+              <strong>Pelajaran Utama:</strong> Penerapan <em>Design Thinking</em> membuktikan bahwa keputusan visual—seperti pemilihan warna semantik hijau pandan, kuning kunyit, dan merah terakota pada <em>UI Kit</em>—harus selalu berpijak pada kebutuhan pengguna dan divalidasi langsung di lapangan bersama pelaku usaha nyata.
+            </p>
+            <p>
+              <strong>Pengembangan Lanjutan:</strong> Menerapkan usulan revisi bilah filter aktif pada prototipe Figma, memperluas pengujian kuantitatif dengan kuesioner <em>System Usability Scale (SUS)</em> kepada lebih banyak pemilik warung dan mahasiswa, serta menambahkan fitur pembaruan status buka/tutup otomatis terjadwal.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Colophon Footer -->
+  <footer class="colophon-footer">
+    <div class="container colophon-grid">
+      <div>
+        <strong class="colophon-title">GANDE MAPS — Peta Kuliner UMKM</strong>
+        <p>Portofolio Praktikum Proyek UAS • Nabil Sunu W. (254311058) • Prodi Teknologi Rekayasa Perangkat Lunak — Politeknik Negeri Madiun</p>
+      </div>
+      <div class="colophon-links">
+        <a href="#topNav" class="btn-tactile-secondary sm-btn">Kembali ke Atas ↑</a>
+        <a href="https://www.figma.com/design/D5GS6HMcO26UZ2KGDI54Wv/GANDEEE-Nabil?node-id=0-1&t=hppoz63JgoKEBzzP-1" target="_blank" rel="noopener noreferrer" class="btn-tactile-primary sm-btn">Figma Prototype ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Modal with Gallery Navigation -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lightboxClose" aria-label="Tutup Pratinjau">✕</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Gambar Sebelumnya">‹</button>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Gambar Berikutnya">›</button>
+    <div class="lb-body">
+      <img id="lightboxImg" src="" alt="Pratinjau Artefak" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
